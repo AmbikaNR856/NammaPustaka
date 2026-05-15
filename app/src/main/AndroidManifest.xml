@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NammaPustaka">
+
+        <!-- Splash Screen (Launcher) -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- AUTHENTICATION -->
+        <activity
+            android:name=".ui.login.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.register.RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.forgot.ForgotPasswordActivity"
+            android:exported="false" />
+
+        <!-- DASHBOARDS -->
+        <activity
+            android:name=".ui.dashboard.DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.student.StudentDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.TeacherDashboardActivity"
+            android:exported="false" />
+
+        <!-- TEACHER TOOLS -->
+        <activity
+            android:name=".ui.teacher.AddBookActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.BookListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.IssueBookActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.ReturnBookActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.OverdueBooksActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.TransactionHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.TeacherProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.TeacherReservationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.teacher.StudentListActivity"
+            android:exported="false" />
+
+        <!-- STUDENT FEATURES -->
+        <activity
+            android:name=".ui.student.StudentProfileActivity"
+            android:exported="false" />
+
+        <!-- PROFILE FEATURES -->
+        <activity
+            android:name=".ui.profile.PersonalDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.profile.ChangePasswordActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.profile.MyActivityActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.profile.SettingsActivity"
+            android:exported="false" />
+
+        <!-- APP FEATURES -->
+        <activity
+            android:name=".ui.bookdetails.BookDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.mybooks.MyBooksActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.qr.QrScannerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.qr.CaptureActivityPortrait"
+            android:screenOrientation="portrait"
+            android:stateNotNeeded="true"
+            android:theme="@style/zxing_CaptureTheme"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+
+    </application>
+
+</manifest>

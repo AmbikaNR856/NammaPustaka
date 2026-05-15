@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Namma Pustaka</string>
+    <string name="app_title">Namma Pustaka</string>
+    <string name="app_tagline">Smart Library Assistant</string>
+    <string name="app_logo_desc">App Logo</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="my_books">My Books</string>
+    <string name="reservations">Reservations</string>
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+    <string name="student_list">Student List</string>
+
+    <!-- Login & Register -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_continue">Login to continue</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="select_role">Select Role</string>
+    <string name="student">Student</string>
+    <string name="teacher">Teacher</string>
+    <string name="login">LOGIN</string>
+    <string name="register">REGISTER</string>
+    <string name="new_user_register">New User? Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="fill_details">Fill your details to register</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="student_icon_desc">Student Icon</string>
+    <string name="teacher_icon_desc">Teacher Icon</string>
+
+    <!-- Dashboards -->
+    <string name="welcome_student">Welcome Student</string>
+    <string name="keep_reading_knowledge">Keep reading and sharing knowledge to others</string>
+    <string name="search_hint">Search books, author...</string>
+    <string name="categories">Categories</string>
+    <string name="view_all">View All</string>
+    <string name="popular_books">Popular Books</string>
+    <string name="leaderboard_title">Top Readers Leaderboard</string>
+
+    <!-- My Books -->
+    <string name="issued">Issued</string>
+    <string name="reserved">Reserved</string>
+    <string name="history">History</string>
+    <string name="issued_on">Issued on: %1$s</string>
+    <string name="due_on">Due on: %1$s</string>
+    <string name="on_time">On Time</string>
+    <string name="overdue">Overdue</string>
+
+    <!-- Book Details -->
+    <string name="about_book">About Book</string>
+    <string name="reviews">Reviews</string>
+    <string name="reserve_book">RESERVE BOOK</string>
+    <string name="rating_format">%1$.1f (%2$d Reviews)</string>
+
+    <!-- Teacher Panel -->
+    <string name="teacher_panel">Teacher Panel</string>
+    <string name="add_new_book">Add New Book</string>
+    <string name="book_list">Book List</string>
+    <string name="issue_book">Issue Book</string>
+    <string name="return_book">Return Book</string>
+    <string name="overdue_books">Overdue Books</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="reservations_list">Student Reservations</string>
+    <string name="issued_to">Issued to: %1$s</string>
+    <string name="due_date_format">Due Date: %1$s</string>
+    <string name="overdue_by_days">Overdue by %1$d days</string>
+    <string name="no_issued_books">No issued books</string>
+
+    <!-- Profile -->
+    <string name="personal_details">Personal Details</string>
+    <string name="change_password">Change Password</string>
+    <string name="my_activity">My Activity</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_desc">Enter your details to reset your password</string>
+    <string name="send_code">SEND CODE</string>
+    <string name="verify_code">VERIFY CODE</string>
+    <string name="reset_password">RESET PASSWORD</string>
+    <string name="verification_code">Verification Code</string>
+    <string name="new_password">New Password</string>
+    <string name="email">Email</string>
+    <string name="forgot_password_info">Demo: A verification code will be sent to your email (simulation)</string>
+
+    <!-- Scanner -->
+    <string name="scan_title">Scan Book QR Code</string>
+    <string name="scan_desc">Align QR code within the frame\nto scan</string>
+
+    <!-- Compatibility -->
+    <string name="my_library">My Library</string>
+    <string name="borrowed_books">Borrowed Books</string>
+    <string name="book_panchatantra">• Panchatantra Stories</string>
+    <string name="issued_books">Issued Books</string>
+    <string name="book_science">• Basic Science Guide</string>
+    <string name="reserved_books">Reserved Books</string>
+    <string name="book_nature">Nature &amp; Environment</string>
+
+</resources>
